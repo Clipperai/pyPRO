@@ -17,8 +17,8 @@ pyPRO/
 ├── Day-08/
 ├── Day-09/
 ├── Day-10/
+├── Day-11/
 │
-├── Day-11/  # Upcoming
 ├── Day-12/  # Upcoming
 ├── Day-13/  # Upcoming
 ├── Day-14/  # Upcoming
@@ -60,7 +60,8 @@ Each day contains the code and work completed for that day.
 | Day 08    | ✅ Completed |
 | Day 09    | ✅ Completed |
 | Day 10    | ✅ Completed |
-| Day 11–30 | 🔜 Upcoming |
+| Day 11    | ✅ Completed |
+| Day 12–30 | 🔜 Upcoming |
 
 ## 🛠️ Tech
 
@@ -70,7 +71,7 @@ Each day contains the code and work completed for that day.
 
 ## 📌 Status
 
-**In Progress — Day 10/30**
+**In Progress — Day 11/30**
 
 The repository will be updated daily as the challenge progresses.
 
