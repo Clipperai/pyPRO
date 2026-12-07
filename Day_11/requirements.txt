@@ -1,0 +1,11 @@
+# Day 11 requirements — install with: pip install -r requirements.txt
+# Only needed for the voice opener (Auto_voice.py / Auto_voice_v2.py).
+# Error_handling.py uses only built-in Python, no install needed.
+
+SpeechRecognition  # Microphone input + Google speech-to-text (listen_command)
+pyttsx3            # Text-to-speech, makes the program speak (speak)
+PyAudio            # Lets SpeechRecognition use your microphone (sr.Microphone)
+
+# Note (Windows): if `pip install PyAudio` fails, use:
+#   pip install pipwin
+#   pipwin install pyaudio
